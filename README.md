@@ -2,6 +2,15 @@
 
 Este repositorio contiene el proyecto Android que empaqueta la aplicación MiHogar original. La app funciona localmente, sin Termux ni servidor, y cada teléfono conserva sus propios datos.
 
+## Primer paso: añadir el proyecto fuente
+
+Descarga el archivo `MiHogar-Android-Source.zip` que se ha preparado y súbelo a la raíz de este repositorio:
+1. Abre el repositorio y pulsa **Add file → Upload files**.
+2. Selecciona `MiHogar-Android-Source.zip`.
+3. Pulsa **Commit changes**.
+
+Ese envío iniciará automáticamente la compilación.
+
 ## Obtener el APK
 
 1. Abre la pestaña **Actions**.
@@ -9,8 +18,6 @@ Este repositorio contiene el proyecto Android que empaqueta la aplicación MiHog
 3. Abre la ejecución más reciente cuando termine en verde.
 4. Descarga el artefacto **MiHogar-APK**.
 5. Extrae `app-debug.apk` y compártelo por Zapya.
-
-Cada envío a la rama `main` compila automáticamente un APK. También se puede iniciar la compilación manualmente desde Actions.
 
 ## Compatibilidad y privacidad
 
